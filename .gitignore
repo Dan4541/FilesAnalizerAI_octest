@@ -1,0 +1,31 @@
+# --- Entorno Virtual ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+
+# --- PyCharm / JetBrains ---
+.idea/
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- Variables de Entorno (Seguridad) ---
+.env
+.flaskenv
+
+# --- Distribución / Paquetes ---
+dist/
+build/
+*.egg-info/
+
+# --- Bases de Datos locales (opcional) ---
+*.sqlite3
